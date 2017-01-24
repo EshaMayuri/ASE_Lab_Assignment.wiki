@@ -17,11 +17,11 @@ Below is the link for the Class diagram:
 
 Below is the link for the pdf file which lists all the screenshots for the above task achieved.
 * [Lab1-Question2(pdf file)](AddUrl)
-* [Board](AddUrl)
-* [Iterations](AddUrl)
-* [Tasks](AddUrl)
-* [BurndownChart-Iteration1](AddUrl)
-* [BurndownChart-Iteration2](AddUrl)
-* [BurndownChart-Iteration3](AddUrl)
+* [Board](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#boards?repos=79764388)
+* [Iterations](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones)
+* [Tasks](https://github.com/EshaMayuri/ASE_Lab_Assignment/issues)
+* [BurndownChart-Iteration1](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#reports?report=burndown&milestoneId=2270289)
+* [BurndownChart-Iteration2](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#reports?report=burndown&milestoneId=2270300)
+* [BurndownChart-Iteration3](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#reports?report=burndown&milestoneId=2270322)
 
 
