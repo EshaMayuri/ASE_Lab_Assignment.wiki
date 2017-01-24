@@ -29,5 +29,6 @@ Below is the link for the pdf file which lists all the screenshots for the above
 This is my newly created wiki page for lab assignment 1 through Github.
 
 4) Create GitHub Account. Create a repository in remote Github. Clone it to local machine.Create 2 (Source and Documentation) directories in local github.Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.
+* [SynctoRemoteGithub](https://github.com/EshaMayuri/ASE_Lab_Assignment/tree/master/LabAssignment1)
 
 
