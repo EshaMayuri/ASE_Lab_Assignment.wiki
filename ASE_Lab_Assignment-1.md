@@ -20,14 +20,13 @@ Below is the link for the Class diagram:
 Create ZenHubTool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 
 ### Solution:
-Below is the link for the pdf file which lists all the screenshots for the above task achieved.
-* [Lab1-Question2(pdf file)](AddUrl)
-* [Board](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#boards?repos=79764388)
-* [Iterations](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones)
-* [Tasks](https://github.com/EshaMayuri/ASE_Lab_Assignment/issues)
-* [BurndownChart-Iteration1](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#reports?report=burndown&milestoneId=2270289)
-* [BurndownChart-Iteration2](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#reports?report=burndown&milestoneId=2270300)
-* [BurndownChart-Iteration3](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#reports?report=burndown&milestoneId=2270322)
+* [Board](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#boards?repos=79764388) - Link for the board with issues in different stages.
+* [Iterations](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones) - Link for the three Iterations created.
+* [Tasks](https://github.com/EshaMayuri/ASE_Lab_Assignment/issues) - Link for the tasks created in different Iterations.
+* [BurndownChart-Iteration1](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#reports?report=burndown&milestoneId=2270289) - Burndown chart for Iteration 1.
+* [BurndownChart-Iteration2](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#reports?report=burndown&milestoneId=2270300) - Burndown chart for Iteration 2.
+* [BurndownChart-Iteration3](https://github.com/EshaMayuri/ASE_Lab_Assignment/milestones#reports?report=burndown&milestoneId=2270322) - Burndown chart for Iteration 3.
+* [Lab1-Question2(pdf file)](AddUrl) - This is the link for the pdf file which lists all the screenshots for the above task achieved.
 
 ### Question 3:
 Create Wiki page. Create a wiki page for your lab assignment through Github.
@@ -36,9 +35,13 @@ Create Wiki page. Create a wiki page for your lab assignment through Github.
 This is my newly created wiki page for lab assignment 1 through Github.
 
 ### Question 4:
-Create GitHub Account. Create a repository in remote Github. Clone it to local machine.Create 2 (Source and Documentation) directories in local github.Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.
+Create GitHub Account. Create a repository in remote Github. Clone it to local machine.
+Create 2 (Source and Documentation) directories in local github. Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.
 
 ### Solution:
-* [SynctoRemoteGithub](https://github.com/EshaMayuri/ASE_Lab_Assignment/tree/master/LabAssignment1)
+* [RemoteRepositoryCreated](https://github.com/EshaMayuri) - A remote repository called ASE_Lab_Assignment is created and it is cloned into local machine.
+* [Source&Documentation](https://github.com/EshaMayuri/ASE_Lab_Assignment/tree/master/LabAssignment1) - Source and Documentation folder are created in local drive and pushed to remote Github.
+* [DocumentationFolder](https://github.com/EshaMayuri/ASE_Lab_Assignment/tree/master/LabAssignment1/Documentation) - Class diagram and burndown chart in the documentation folder.
+* [CloningRemoteGithub & PushingChagesToGithub](https://github.com/EshaMayuri/ASE_Lab_Assignment/tree/master/LabAssignment1) - This is the link for the pdf file which lists all the screenshots for the task performed to clone remote github into local machine and adding 2 folders Source & Documentation and pushing it to remote Github.
 
 
