@@ -38,7 +38,7 @@ Create GitHub Account. Create a repository in remote Github. Clone it to local m
 Create 2 (Source and Documentation) directories in local github. Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.
 
 ### Solution:
-* [RemoteRepositoryCreated](https://github.com/EshaMayuri) - A remote repository called ASE_Lab_Assignment is created and it is cloned into local machine.
+* [RemoteRepositoryCreated](https://github.com/EshaMayuri?tab=repositories) - A remote repository called ASE_Lab_Assignment is created and it is cloned into local machine.
 * [Source&Documentation](https://github.com/EshaMayuri/ASE_Lab_Assignment/tree/master/LabAssignment1) - Source and Documentation folder are created in local drive and pushed to remote Github.
 * [DocumentationFolder](https://github.com/EshaMayuri/ASE_Lab_Assignment/tree/master/LabAssignment1/Documentation) - Class diagram and burndown chart in the documentation folder.
 * [Lab1-Solution4(pdf)](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment1/Documentation/LabSolution4.pdf) - This is the link for the pdf file which lists all the screenshots for the task performed to clone remote github into local machine and adding 2 folders Source & Documentation and pushing it to remote Github.
