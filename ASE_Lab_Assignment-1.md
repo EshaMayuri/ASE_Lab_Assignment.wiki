@@ -6,6 +6,8 @@ _Class ID - 50_
 
 _Umkc Id - em7gh@mail.umkc.edu_
 
+_Deadline: 01/25/2017_
+
 Lab Assignment Tasks:
 
 ### Question 1:
