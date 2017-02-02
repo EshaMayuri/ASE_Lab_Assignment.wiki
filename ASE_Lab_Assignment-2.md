@@ -34,6 +34,9 @@ Registration page validates for missing data or password missmatch
 
 After registration login details are stored locally and registration page navigates to login page. Valid registered user can only login.
 
+Local storage functionality is implemented in login.js file:
+
+
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/OnSuccessfulRegistrationDirectingtoLogin.png)
 
 validating for missing data:
