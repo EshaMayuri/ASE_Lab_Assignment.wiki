@@ -29,7 +29,7 @@ Registration page validates for missing data or password missmatch
 
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/RegistrationPromtForMissingData.png)
 
-https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/passwordMissmatchDuringRegistration.png
+![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/passwordMissmatchDuringRegistration.png)
 
 
 After registration login details are stored locally and registration page navigates to login page. Valid registered user can only login.
@@ -48,4 +48,17 @@ On successful login
 
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/OnSuccessfullogin.png)
 
-https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/HomePageAutoComplete.png
+4) Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
+
+
+Home page with Auto complete feature, end to end feature and displaying temperature at start and destination:
+
+![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/HomePageAutoComplete.png)
+
+![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/HomePageDirections%26Temp.png)
+
+5) Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint http://www.jslint.com/
+
+Please find the pdf file with screenshots of jsList code check.
+
+https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/jsLint.pdf
