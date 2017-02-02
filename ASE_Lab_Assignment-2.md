@@ -11,9 +11,6 @@ Deadline: 01/25/2017
 Lab Assignment Tasks:
 
 1) Create Wireframes and a web application with at least 3 pages:
-Login Wireframe:
-![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/Login.jpg)
-Registration Wireframe:
-![RegistrationWireframe](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/RegistrationPage.jpg)
-Home Page Wireframe:
-https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/HomePage.jpg
+![Login](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/Login.jpg)
+![Registration](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/RegistrationPage.jpg)
+![Home Page](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/HomePage.jpg)
