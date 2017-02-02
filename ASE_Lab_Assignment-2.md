@@ -11,4 +11,4 @@ Deadline: 01/25/2017
 Lab Assignment Tasks:
 
 1) Create Wireframes and a web application with at least 3 pages:
-![Login Page](C:\Users\Esha Mayuri\Documents\Umkc\ASE\LabAssignments\LabAssignment-2\Documentation\Login.jpg)
+![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment1/Documentation/ClassDiagram.jpg)
