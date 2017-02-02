@@ -48,6 +48,11 @@ On successful login
 
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/OnSuccessfullogin.png)
 
+
+3) Register: Should have a form to take basic information from the user.
+
+![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/RegistrationPageScreenshot.jpg.png)
+
 4) Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
 
 
