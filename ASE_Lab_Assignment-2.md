@@ -25,3 +25,27 @@ On clicking register button it redirects to registration page:
 
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/RegistrationPageScreenshot.jpg.png)
 
+Registration page validates for missing data or password missmatch
+
+![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/RegistrationPromtForMissingData.png)
+
+https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/passwordMissmatchDuringRegistration.png
+
+
+After registration login details are stored locally and registration page navigates to login page. Valid registered user can only login.
+
+![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/OnSuccessfulRegistrationDirectingtoLogin.png)
+
+validating for missing data:
+
+![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/LoginpageValidation1.png)
+
+Denying unregistered email id:
+
+![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/LoginPageValidation2.png)
+
+On successful login
+
+![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/OnSuccessfullogin.png)
+
+https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment2/Documentation/HomePageAutoComplete.png
