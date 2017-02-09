@@ -43,5 +43,6 @@ Then displaying movie details:
 
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment3/Documentation/MovieWithNoReviewspage2.png)
 
-
+JsLint:
+![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment3/Documentation/JsLint.png)
 I have used TMDB API in this assignment as I wanted to get some hands on with this API, as I will be using it for my ASE main project.
