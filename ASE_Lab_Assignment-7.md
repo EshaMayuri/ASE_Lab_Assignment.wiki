@@ -47,12 +47,12 @@ Home Page: Will display the current location of the user on maps. On selecting a
 
 Testing:
 
-Created 
+Created test case and below are few screenshots:
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment-7/Documentation/testing.png)
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment-7/Documentation/conf.js-file.png)
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment-7/Documentation/testing1.png)
 
-Below is the link for the code to the test cases file
+also find the link for the code to the other test cases file
 https://github.com/EshaMayuri/ASE_Lab_Assignment/tree/master/LabAssignment-7/source/mySampleApp/tests
 
 
