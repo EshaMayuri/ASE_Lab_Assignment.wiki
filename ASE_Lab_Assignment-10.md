@@ -80,4 +80,5 @@ Below is the screenshot of the data in mLab:
 Tried to deploy my application in amazon but because of some version issues the nodeJs application is not getting initiated through AWS:
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment-10/Documentation/AWSUpload.png)
 When trying to run the application:
+"http://sample-env-2.irrusw8cir.us-west-2.elasticbeanstalk.com/"
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment-10/Documentation/AWSRunFailure.png)
