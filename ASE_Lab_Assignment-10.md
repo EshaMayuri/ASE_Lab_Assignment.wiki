@@ -77,8 +77,11 @@ On selecting it the user will be taken back to initial page:
 Below is the screenshot of the data in mLab:
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment-10/Documentation/mlab.png)
 
-Tried to deploy my application in amazon but because of some version issues the nodeJs application is not getting initiated through AWS:
+Tried to deploy my application in amazon but because of some version issues the nodeJs application is not getting initialized through AWS:
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment-10/Documentation/AWSUpload.png)
-When trying to run the application:
+
+Below is the URL for my application in AWS:
 "http://sample-env-2.irrusw8cir.us-west-2.elasticbeanstalk.com/"
+
+But when I am trying to run the application because of the version issue the server is not getting initialized:
 ![](https://github.com/EshaMayuri/ASE_Lab_Assignment/blob/master/LabAssignment-10/Documentation/AWSRunFailure.png)
